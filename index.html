@@ -1912,21 +1912,22 @@ var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof H
 }
 
 /* Contact Us: 기본 연한 초록색 -> 마우스 올리면 파란색 */
-.custom-main-btns .btn-style-two {
+.btn-box.custom-main-btns a.theme-btn.btn-style-two,
+.btn-box.custom-main-btns a.theme-btn.btn-style-two .btn-title {
+    background: #7cd992 !important;
     background-color: #7cd992 !important;
     border-color: #7cd992 !important;
     color: #1f2937 !important;
 }
-.custom-main-btns .btn-style-two .btn-title {
-    color: #1f2937 !important;
-}
-.custom-main-btns .btn-style-two:hover,
-.custom-main-btns .btn-style-two .btn-title::before {
+.btn-box.custom-main-btns a.theme-btn.btn-style-two:hover,
+.btn-box.custom-main-btns a.theme-btn.btn-style-two:hover .btn-title,
+.btn-box.custom-main-btns a.theme-btn.btn-style-two .btn-title::before {
+    background: #1e6fd9 !important;
     background-color: #1e6fd9 !important;
     border-color: #1e6fd9 !important;
 }
-.custom-main-btns .btn-style-two:hover,
-.custom-main-btns .btn-style-two:hover .btn-title {
+.btn-box.custom-main-btns a.theme-btn.btn-style-two:hover,
+.btn-box.custom-main-btns a.theme-btn.btn-style-two:hover .btn-title {
     color: #ffffff !important;
 }
 </style>					
