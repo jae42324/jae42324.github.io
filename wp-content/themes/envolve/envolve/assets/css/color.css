@@ -335,6 +335,46 @@ a {
   background-image: -moz-linear-gradient( 0deg, rgb(253,74,54) 16%, rgb(255,131,0) 100%);
   background-image: -webkit-linear-gradient( 0deg, rgb(253,74,54) 16%, rgb(255,131,0) 100%);
   background-image: -ms-linear-gradient( 0deg, rgb(253,74,54) 16%, rgb(255,131,0) 100%);
+	
+/*26.12.29 메인 페이지 버튼 색상 추가 */
+/* Our Company: 기본 파란색 -> 마우스 올리면 연한 초록색 */
+.custom-main-btns .btn-style-one {
+    background-color: #1e6fd9 !important;
+    border-color: #1e6fd9 !important;
+    color: #ffffff !important;
+}
+.custom-main-btns .btn-style-one .btn-title {
+    color: #ffffff !important;
+}
+.custom-main-btns .btn-style-one:hover,
+.custom-main-btns .btn-style-one .btn-title::before {
+    background-color: #7cd992 !important;
+    border-color: #7cd992 !important;
+}
+.custom-main-btns .btn-style-one:hover,
+.custom-main-btns .btn-style-one:hover .btn-title {
+    color: #1f2937 !important;
+}
+
+/* Contact Us: 기본 연한 초록색 -> 마우스 올리면 파란색 */
+.custom-main-btns .btn-style-two {
+    background-color: #7cd992 !important;
+    border-color: #7cd992 !important;
+    color: #1f2937 !important;
+}
+.custom-main-btns .btn-style-two .btn-title {
+    color: #1f2937 !important;
+}
+.custom-main-btns .btn-style-two:hover,
+.custom-main-btns .btn-style-two .btn-title::before {
+    background-color: #1e6fd9 !important;
+    border-color: #1e6fd9 !important;
+}
+.custom-main-btns .btn-style-two:hover,
+.custom-main-btns .btn-style-two:hover .btn-title {
+    color: #ffffff !important;
+}
+
 }
 
 
